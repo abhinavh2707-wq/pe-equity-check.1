@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PE Equity Check Dashboard — Team Thunderbolt</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Team Thunderbolt · PROJ/TS5320</p>
+        <h1>PE Equity Check Dashboard</h1>
+      </div>
+      <span class="badge-sim">Simulated aggregate sample data</span>
+    </div>
+    <nav class="nav-bar" aria-label="Main navigation">
+      <div class="container nav-links">
+        <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#/activities" data-route="activities">Activities</a>
+        <a href="#/wellbeing" data-route="wellbeing">Wellbeing</a>
+        <a href="#/input" data-route="input">Student Input</a>
+        <a href="#/admin" data-route="admin">Admin Editing</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="container main-content" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Privacy rule:</strong> Simulated aggregate sample data only (Grades 6–9). No names, student IDs, emails, or photos are collected. Groups smaller than 5 are suppressed.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
